@@ -1,39 +1,57 @@
-# Hey, I'm Thanh 👋
+<a href="https://thanhhuynh.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/hero-dark-still.webp">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/hero-light-still.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.webp">
+    <img alt="Thanh Huynh, iOS engineer at GameChanger, New York. I build growth experiments, SwiftUI apps, games, with Claude Code." src="./assets/hero-light.webp" width="100%">
+  </picture>
+</a>
 
-iOS engineer at **[GameChanger](https://gc.com)** (DICK'S Sporting Goods), shipping
-production Swift/SwiftUI, and co-founder of **[Loopy](https://loopy.games)**. I care
-about performance-critical UI, LLM-native developer workflows, and small software that
-feels handmade.
+I'm an iOS engineer at **[GameChanger](https://gc.com)**, the youth-sports app from DICK'S Sporting Goods. I design the A/B test, ship the feature, and read the results. After hours I'm co-founder and CTO of **[Loopy](https://loopy.games)**, and I build small software that feels handmade.
 
-### 🗺️ Featured — [The Atlas](https://llm-visualization.pages.dev)
+**[thanhhuynh.io](https://thanhhuynh.io)** · [LinkedIn](https://www.linkedin.com/in/thanhthuynh/) · [thanhthuynh7@gmail.com](mailto:thanhthuynh7@gmail.com)
 
-An interactive, nautical-chart-themed explainer of LLM internals — context windows,
-inference, agents, and loops, charted as one map. Includes a live decode panel running
-an exact softmax with temperature / top-p controls, right in the page.
+<br>
 
-**[llm-visualization.pages.dev](https://llm-visualization.pages.dev)** ·
-[source](https://github.com/thanhthuynh/llm-visualization) · React 19 · TypeScript 5.7 strict · Tailwind v4 · Vite · Playwright
+<a href="https://loopy.games"><img alt="Loopy: Your tables play. Your menu is the prize. Two phones show a win screen with three carrot stamps and the Axe Throw game." src="./assets/loopy.webp" width="100%"></a>
 
-### 🛠️ Also building
+### [Loopy](https://loopy.games)
 
-- 🎲 **[Loopy](https://loopy.games)** — the in-person social app for iPhone: 12
-  pass-the-phone party games, now in TestFlight. I run the iOS release pipeline
-  (Xcode Cloud + fastlane), built account deletion and privacy-first analytics, and
-  rebuilt the site in Next.js.
-- 🍈 **Honeydew** *(private)* — a small app for two: a shared photo wall, lists, and
-  one-tap push "pings". SwiftUI + Supabase, built solo with agentic Claude Code workflows.
-- 💘 **[valentines-app](https://github.com/thanhthuynh/valentines-app)** — a little Swift
-  app for someone special.
+Table games for bars and restaurants. Guests scan the QR on their table, play quick phone games against other tables, and win a discount the venue sets. Nothing to download, no hardware to buy. **Pilots are opening in New York City.**
 
-### 🧰 Stack
+It started as an iPhone party-games app (12 games, on TestFlight) and is now a web app that starts with one scan.
 
-`Swift 6` `SwiftUI` `TCA` `CloudKit` `UIKit` · `Supabase` `Firebase` `Xcode Cloud` ·
-`React 19` `Next.js` `TypeScript` `Tailwind v4` · `Claude Code` `MCP` `LLM APIs`
-`Statsig` `Snowplow`
+Co-founder and CTO · Next.js 16 · React 19 · TypeScript · Supabase · Three.js
 
-### 📫 Say hi
+<br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-thanhthuynh-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thanhthuynh/)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://llm-visualization.pages.dev"><img alt="The Atlas: a nautical chart linking context window, retrieval, the pipeline, agents and subagents." src="./assets/atlas.webp" width="100%"></a>
+<h3><a href="https://llm-visualization.pages.dev">The Atlas</a></h3>
+<p>How language models work, drawn as a nautical chart: context windows, RAG, inference, agents, loops. Drag temperature and top-p and an exact softmax decode reruns in your browser.</p>
+<p><b>Live</b> · <a href="https://github.com/thanhthuynh/llm-visualization">source</a> · React 19 · TypeScript · Tailwind v4</p>
+</td>
+<td width="50%" valign="top">
+<img alt="Honeydew: a shared bucket list and a grid of one-tap pings, with sample data." src="./assets/honeydew.webp" width="100%">
+<h3>Honeydew</h3>
+<p>A private little iPhone app for two: a shared photo wall, one-tap pings, lists, favor coupons, and an anniversary Wrapped. Built solo, with 2,700+ tests and row-level security on every shared table.</p>
+<p><b>TestFlight</b> · private · Swift 6 · SwiftUI · Supabase</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://thanhhuynh.io"><img alt="A small 3D island at sunset with a red car parked in front of THANH HUYNH spelled in blocks." src="./assets/site.webp" width="100%"></a>
+<h3><a href="https://thanhhuynh.io">thanhhuynh.io</a></h3>
+<p>My site. The liquid-chrome lens at the top is a portal into a 3D island you can drive around, with seven games on it. Take the red car.</p>
+<p><b>Live</b> · Astro · TypeScript · Three.js · GSAP</p>
+</td>
+</tr>
+</table>
 
-thanhthuynh7@gmail.com — always up for conversations about iOS, LLM tooling, or making
-software feel personal.
+<br>
+
+**Toolbox** &nbsp; Swift 6 · SwiftUI · UIKit · TCA &nbsp;/&nbsp; React · Next.js · TypeScript · Astro &nbsp;/&nbsp; Supabase · Firebase · Xcode Cloud · Statsig &nbsp;/&nbsp; Claude Code · MCP
+
+Also here: <a href="https://github.com/thanhthuynh/valentines-app">valentines-app</a>, a little Swift app for someone special. Always up for talking iOS, experiments, and building with AI.
